@@ -50,6 +50,8 @@ Open Directoryボタンを押しダイアログからAIイラストが格納さ�
 
 生成パラメータ表示エリアの「Copy to Editor」ボタンをクリックするとエディターエリアに表示されているプロンプトをコピーします。
 
+![version3 0 0_エディターへコピー](https://user-images.githubusercontent.com/31563549/220926617-2be18049-28ea-40f1-8fab-1a8d281ef561.gif)
+
 ## エディター
 
 ### プロンプトを編集する
