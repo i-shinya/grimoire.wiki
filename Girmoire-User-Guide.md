@@ -87,7 +87,7 @@ Open Directoryボタンを押しダイアログからAIイラストが格納さ�
 ## SNS
 
 i-shinya (@ishinya4)
-https://twitter.com/home
+https://twitter.com/IT41394313
 
 
 
