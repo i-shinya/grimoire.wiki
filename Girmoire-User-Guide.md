@@ -1,5 +1,3 @@
-# Grimoire User Guide
-
 Grimoireユーザガイドです。
 現時点ではGrimoireが提供している機能は多くありません。機能追加の希望（バグ報告も）ありましたらページ下部のSNSアカウントへの連絡もしくはGithub Issuesへの追加をお願いします。
 
