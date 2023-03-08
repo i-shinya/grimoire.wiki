@@ -72,7 +72,7 @@ Open Directoryボタンを押しダイアログからAIイラストが格納さ�
 |  Ctrl + 矢印↓  |  一つ下行と入れ替える  |
 |  Enter  |  下に行を追加する  |
 |  Shift + Enter  |  上に行を追加する  |
-|  Delete  |  行を削除する  |
+|  Ctrl + Backspace |  行を削除する  |
 
 ### プロンプトをコピーする
 
