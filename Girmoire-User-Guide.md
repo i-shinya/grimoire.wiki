@@ -90,6 +90,14 @@ Open Directoryボタンを押しダイアログからAIイラストが格納さ�
 |  Alt + C  |  ポジティブプロンプトをクリップボードにコピーする  |
 |  Alt + Shift + C  |  ネガティブプロンプトをクリップボードにコピーする  |
 
+## 右サイドバー
+
+### 子ウィンドウ生成
+
+DeepLとChatGPTを子ウィンドウで開くだけです。適当につかってください。（ログインは自身でお願いします）
+
+![version5 0 1_動作確認_3](https://user-images.githubusercontent.com/31563549/224698299-380fcf16-7feb-4496-8f5d-236d174edb99.gif)
+
 ## SNS
 
 Twitter（エンジニア垢）
