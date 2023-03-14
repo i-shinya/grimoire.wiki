@@ -103,10 +103,8 @@ DeepLとChatGPTを子ウィンドウで開くだけです。適当につかっ�
 Twitter（エンジニア垢）
 i-shinya (@ishinya4) https://twitter.com/ishinya4
 
-Twitter（AI垢）
+Twitter（AIイラスト垢）
 sora (@IT41879213) https://twitter.com/IT41879213
 
-Misskey
-sora (@[sora_it@misskey.io](mailto:sora_it@misskey.io)) https://misskey.io/@sora_it
 
 
